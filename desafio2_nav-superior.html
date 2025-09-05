@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Desafio - Menu superior</title>
+        <style>
+            * {
+                font-family: arial;
+                margin: 0;
+                padding: 0;
+            }
+
+            nav {
+                background-color: #b20000;
+                color: white;
+                width: 100%;
+                position: fixed;
+                top: 0;
+                left: 0;
+            }
+
+            nav ul {
+                list-style: none;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+
+            nav li {
+                width: 160px;
+                padding: 15px;
+                text-align: center;
+            }
+
+            nav li:hover {
+                background-color: #575757;
+            }
+
+            nav a {
+                color: white;
+                text-decoration: none;
+            }
+
+            main {
+                padding: 20px;
+                margin-top: 55px;
+            }
+
+            .menuSuspenso {
+                position: relative;
+                display: inline-block;
+            }
+
+            .opcoesMenu {
+                display: none;
+                position: absolute;
+                background-color: #b20000;
+                min-width: 160px;
+                box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+                flex-direction: column;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                transition: .5s;
+            }
+
+            .menuSuspenso:hover .opcoesMenu {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+            }
+        </style>
+    </head>
+    <body>
+        <nav>
+            <ul>
+                <li class="menuSuspenso">
+                    <a href="#sul">Sul</a>
+                    <ul class="opcoesMenu">
+                        <li><a href="#pr">Paraná (PR)</a></li>
+                        <li><a href="#rs">Rio Grande do Sul (RS)</a></li>
+                        <li><a href="#sc">Santa Catarina (SC)</a></li>
+                    </ul>
+                </li>
+                <li class="menuSuspenso">
+                    <a href="#sudeste">Sudeste</a>
+                    <ul class="opcoesMenu">
+                        <li><a href="#sp">São Paulo (SP)</a></li>
+                        <li><a href="#rj">Rio de Janeiro (RJ)</a></li>
+                        <li><a href="#es">Espírito Santo (ES)</a></li>
+                        <li><a href="#mg">Minas Gerais (MG)</a></li>
+                    </ul>
+                </li>
+                <li class="menuSuspenso">
+                    <a href="#centrooeste">Centro-Oeste</a>
+                    <ul class="opcoesMenu">
+                        <li><a href="#mt">Mato Grosso (MT)</a></li>
+                        <li><a href="#ms">Mato Grosso do Sul (MS)</a></li>
+                        <li><a href="#go">Goiás (GO)</a></li>
+                    </ul>
+                </li>
+                <li class="menuSuspenso">
+                    <a href="#norte">Norte</a>
+                    <ul class="opcoesMenu">
+                        <li><a href="#am">Amazonas (AM)</a></li>
+                        <li><a href="#rr">Roraima (RR)</a></li>
+                        <li><a href="#ap">Amapá (AP)</a></li>
+                        <li><a href="#pa">Pará (PA)</a></li>
+                        <li><a href="#to">Tocantins (TO)</a></li>
+                        <li><a href="#ro">Rondônia (RO)</a></li>
+                        <li><a href="#ac">Acre (AC)</a></li>
+                    </ul>
+                </li>
+                <li class="menuSuspenso">
+                    <a href="#nordeste">Nordeste</a>
+                    <ul class="opcoesMenu">
+                        <li><a href="#ma">Maranhão (MA)</a></li>
+                        <li><a href="#pi">Piauí (PI)</a></li>
+                        <li><a href="#ce">Ceará (CE)</a></li>
+                        <li><a href="#rn">Rio Grande do Norte (RN)</a></li>
+                        <li><a href="#pe">Pernambuco (PE)</a></li>
+                        <li><a href="#pb">Paraíba (PB)</a></li>
+                        <li><a href="#se">Sergipe (SE)</a></li>
+                        <li><a href="#al">Alagoas (AL)</a></li>
+                        <li><a href="#ba">Bahia (BA)</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </body>
+</html>
